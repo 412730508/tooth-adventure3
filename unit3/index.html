@@ -284,8 +284,8 @@ button.secondary { background:#eef1ed !important; color:#4f6e7b !important; box-
           <div class="choice-list" id="habit-choices"><button class="choice habit-option" type="button" data-habit="water" aria-pressed="false"><img class="inline-art" src="images/water.svg" alt="" aria-hidden="true"> 口渴時先喝白開水</button><button class="choice habit-option" type="button" data-habit="snack" aria-pressed="false"><img class="inline-art" src="images/clock.svg" alt="" aria-hidden="true"> 點心安排好時間，不整天一直吃甜食</button><button class="choice habit-option" type="button" data-habit="brush" aria-pressed="false"><img class="inline-art" src="images/toothbrush.svg" alt="" aria-hidden="true"> 和家人一起記得早晚刷牙</button></div>
           <p class="feedback" id="habit-feedback" role="status">選一件你願意先試試看的事。</p>
           <div class="task"><strong>最後說一說 · 約 1 分鐘</strong><p>說一句話：今晚你想先試哪一件事？</p></div>
-          <div class="callout">牙齒疼痛或出血，請告訴家人並找牙醫。完成後可進入六題課程評測。</div>
-          <p><a class="button-link" href="${GENIALLY}" target="_blank" rel="noopener">延伸互動（選做） ↗</a></p>
+          <div class="callout">牙齒疼痛或出血，請告訴家人並找牙醫。試試護牙小測驗。</div>
+          <p><a class="button-link" href="${GENIALLY}" target="_blank" rel="noopener">牙寶互動故事 ↗</a></p>
           <p class="source-links">衛教參考：<a href="https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries" target="_blank" rel="noopener">世界衛生組織：糖與蛀牙</a>、<a href="https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html" target="_blank" rel="noopener">美國 CDC：兒童口腔保健</a>、<a href="https://www.ada.org/resources/ada-library/oral-health-topics/dental-erosion" target="_blank" rel="noopener">美國牙醫學會：酸與牙齒</a>。</p>`
       }
     ];
@@ -315,7 +315,7 @@ button.secondary { background:#eef1ed !important; color:#4f6e7b !important; box-
       $('lesson-panel').scrollTop = 0;
       $('prev-step').disabled = stepIndex === 0;
       $('prev-step').style.opacity = stepIndex === 0 ? '.55' : '1';
-      $('next-step').textContent = stepIndex === steps.length - 1 ? '前往評測 →' : '下一站：' + steps[stepIndex + 1].title + ' →';
+      $('next-step').textContent = stepIndex === steps.length - 1 ? '開始護牙小測驗 →' : '下一站：' + steps[stepIndex + 1].title + ' →';
       dialogueIndex = 0;
       renderDialogue();
       bindActivities();
