@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="牙寶歷險記第二單元：透過故事、排序、配對與知識挑戰，認識乳齒、恆齒與牙齒構造。" />
   <title>牙寶歷險記｜第二單元：牙齒王國大探索</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23173b57'/%3E%3Ctext x='50' y='72' text-anchor='middle' font-size='64'%3E🦷%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="images/tooth-hero.png" />
   <style>
     :root {
       --navy: #173b57;
@@ -317,7 +317,9 @@
       text-align: center;
     }
 
-    .image-fallback span { font-size: clamp(3rem, 8vw, 5.6rem); line-height: 1; }
+    .unit2-icon { display:inline-block; width:1em; height:1em; overflow:visible; vertical-align:-.16em; flex:none; }
+    .image-fallback .fallback-art { width:clamp(3rem, 8vw, 5.6rem); height:clamp(3rem, 8vw, 5.6rem); }
+    .image-fallback small { color: var(--muted); font-size: 0.86rem; font-weight: 700; }
     .image-fallback small { color: var(--muted); font-size: 0.86rem; font-weight: 700; }
 
     .image-slot.loaded .image-fallback { display: none; }
@@ -378,7 +380,8 @@
     .knowledge-card,
     .category-card,
     .completion-item { padding: 18px; }
-    .knowledge-card .icon, .category-card .icon { font-size: 2rem; }
+    .knowledge-card .icon, .category-card .icon { display:grid; width:2.35rem; height:2.35rem; place-items:center; }
+    .knowledge-card .icon .unit2-icon, .category-card .icon .unit2-icon { width:2.2rem; height:2.2rem; }
     .knowledge-card p, .category-card p { margin-bottom: 0; color: var(--muted); }
 
     .hidden { display: none !important; }
@@ -1317,10 +1320,10 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
             </div>
             <div>
               <div class="image-slot" data-image="yabao">
-                <div class="image-fallback"><span>🦷</span><small>牙寶角色圖</small></div>
+                <div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>牙寶角色圖</small></div>
               </div>
               <div class="image-slot compact" data-image="openingScene" style="margin-top:12px;">
-                <div class="image-fallback"><span>🦷</span><small>海底牙齒王國與牙齒城堡</small></div>
+                <div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>海底牙齒王國與牙齒城堡</small></div>
               </div>
             </div>
           </div>
@@ -1340,13 +1343,13 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
           </div>
           <div class="character-grid">
             <article class="character-card">
-              <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><span>🌱</span><small>乳乳角色圖</small></div></div>
-              <h3>🌱 乳乳</h3>
+              <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"/></svg><small>乳乳角色圖</small></div></div>
+              <h3><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"></use></svg> 乳乳</h3>
               <p>「我是乳乳！小朋友最早長出來的一批牙齒，就是乳齒。」</p>
             </article>
             <article class="character-card">
-              <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><span>🛡️</span><small>恆恆角色圖</small></div></div>
-              <h3>🛡️ 恆恆</h3>
+              <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#shield"/></svg><small>恆恆角色圖</small></div></div>
+              <h3><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#shield"></use></svg> 恆恆</h3>
               <p>「我是恆恆！乳齒完成任務之後，我們會慢慢接替它們的位置。」</p>
             </article>
           </div>
@@ -1359,11 +1362,11 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
             <div class="feedback" id="babyFeedback" role="status" aria-live="polite"></div>
           </div>
           <div class="knowledge-grid hidden" id="babyKnowledge">
-            <article class="knowledge-card"><div class="icon">🍎</div><h3>咀嚼</h3><p>乳齒可以幫助小朋友咬和咀嚼食物。</p></article>
-            <article class="knowledge-card"><div class="icon">💬</div><h3>說話</h3><p>牙齒也會參與我們發音與說話。</p></article>
-            <article class="knowledge-card"><div class="icon">📍</div><h3>保留位置</h3><p>乳齒也會替後來的恆齒保留適當的位置。</p></article>
+            <article class="knowledge-card"><div class="icon"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#apple"></use></svg></div><h3>咀嚼</h3><p>乳齒可以幫助小朋友咬和咀嚼食物。</p></article>
+            <article class="knowledge-card"><div class="icon"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#speech"></use></svg></div><h3>說話</h3><p>牙齒也會參與我們發音與說話。</p></article>
+            <article class="knowledge-card"><div class="icon"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#position"></use></svg></div><h3>保留位置</h3><p>乳齒也會替後來的恆齒保留適當的位置。</p></article>
             <div class="story-chat-row">
-              <button class="story-chat-button" type="button" data-story-dialogue="baby-matters" aria-pressed="false">💬 回答乳乳的心裡話</button>
+              <button class="story-chat-button" type="button" data-story-dialogue="baby-matters" aria-pressed="false"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#speech"></use></svg> 回答乳乳的心裡話</button>
             </div>
           </div>
           <div class="actions hidden" id="babyContinue"><button class="primary" type="button" data-go="3">進入換牙時間線 →</button></div>
@@ -1420,8 +1423,8 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
           </div>
           <div class="two-column">
             <div>
-              <div class="image-slot compact" data-image="crownGuide"><div class="image-fallback"><span>👑</span><small>冠冠隊長角色圖</small></div></div>
-              <div class="dialogue" style="margin-top:12px;"><strong>👑 冠冠隊長</strong>「張開嘴巴時，我們通常只看得到牙齒的一部分。先猜猜看吧！」</div>
+              <div class="image-slot compact" data-image="crownGuide"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#crown"/></svg><small>冠冠隊長角色圖</small></div></div>
+              <div class="dialogue" style="margin-top:12px;"><strong><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#crown"></use></svg> 冠冠隊長</strong>「張開嘴巴時，我們通常只看得到牙齒的一部分。先猜猜看吧！」</div>
               <div class="question-box">
                 <h3>我們張開嘴巴看到的牙齒，就是整顆牙齒嗎？</h3>
                 <div class="choices" id="wholeToothChoices">
@@ -1432,15 +1435,15 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
               </div>
             </div>
             <div class="tooth-stage" id="positionStage" data-highlight="">
-              <div class="image-slot" data-image="toothFull"><div class="image-fallback"><span>🦷</span><small>牙齒外形示意圖</small></div></div>
+              <div class="image-slot" data-image="toothFull"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>牙齒外形示意圖</small></div></div>
               <div class="tooth-zone zone-crown">牙冠區域</div>
               <div class="tooth-zone zone-root">牙根區域</div>
             </div>
           </div>
           <div class="hidden" id="positionLesson">
             <div class="explore-buttons">
-              <button class="explore-button" type="button" data-position-part="crown">👑 探索牙冠</button>
-              <button class="explore-button" type="button" data-position-part="root">⚓ 探索牙根</button>
+              <button class="explore-button" type="button" data-position-part="crown"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#crown"></use></svg> 探索牙冠</button>
+              <button class="explore-button" type="button" data-position-part="root"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#root"></use></svg> 探索牙根</button>
             </div>
             <div class="callout" id="positionCallout" role="status"></div>
             <div class="hidden" id="positionMatch">
@@ -1457,9 +1460,9 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
               <div class="feedback" id="positionFeedback" role="status" aria-live="polite"></div>
             </div>
             <div class="hidden" id="positionComplete">
-              <div class="mnemonic">🎉 牙齒位置地圖完成！記憶口訣：牙冠在上，牙根在下。</div>
+              <div class="mnemonic"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#celebration"></use></svg> 牙齒位置地圖完成！記憶口訣：牙冠在上，牙根在下。</div>
               <div class="story-chat-row">
-                <button class="story-chat-button" type="button" data-story-dialogue="one-tooth-two-places" aria-pressed="false">💬 和冠冠隊長確認位置</button>
+                <button class="story-chat-button" type="button" data-story-dialogue="one-tooth-two-places" aria-pressed="false"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#speech"></use></svg> 和冠冠隊長確認位置</button>
               </div>
               <div class="actions"><button class="primary" type="button" data-go="5">打開牙齒內部 →</button></div>
             </div>
@@ -1476,26 +1479,26 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
           </div>
           <div class="two-column">
             <div>
-              <div class="image-slot compact" data-image="brightDoctor"><div class="image-fallback"><span>✨</span><small>亮亮博士角色圖</small></div></div>
-              <div class="dialogue" style="margin-top:12px;"><strong>✨ 亮亮博士</strong>「牙冠和牙根是在說牙齒的位置。接下來我們要把牙齒打開，看看裡面的構造。」</div>
-              <div class="actions"><button class="primary" id="openCrossSection" type="button">🔍 開啟剖面探索</button></div>
+              <div class="image-slot compact" data-image="brightDoctor"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sparkle"/></svg><small>亮亮博士角色圖</small></div></div>
+              <div class="dialogue" style="margin-top:12px;"><strong><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sparkle"></use></svg> 亮亮博士</strong>「牙冠和牙根是在說牙齒的位置。接下來我們要把牙齒打開，看看裡面的構造。」</div>
+              <div class="actions"><button class="primary" id="openCrossSection" type="button"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#magnifier"></use></svg> 開啟剖面探索</button></div>
             </div>
             <div class="tooth-stage" id="insideStage" data-highlight="">
-              <div class="image-slot" data-image="toothFull" id="insideImage"><div class="image-fallback"><span>🦷</span><small>牙齒外形與牙冠牙根</small></div></div>
+              <div class="image-slot" data-image="toothFull" id="insideImage"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>牙齒外形與牙冠牙根</small></div></div>
               <div class="tooth-zone zone-enamel hidden" id="enamelZone">琺瑯質</div>
               <div class="tooth-zone zone-dentin hidden" id="dentinZone">象牙質</div>
             </div>
           </div>
           <div class="hidden" id="insideLesson">
             <div class="explore-buttons">
-              <button class="explore-button" type="button" data-inside-part="enamel">✨ 探索琺瑯質</button>
-              <button class="explore-button" type="button" data-inside-part="dentin">🔍 探索象牙質</button>
+              <button class="explore-button" type="button" data-inside-part="enamel"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sparkle"></use></svg> 探索琺瑯質</button>
+              <button class="explore-button" type="button" data-inside-part="dentin"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#magnifier"></use></svg> 探索象牙質</button>
             </div>
             <div class="callout" id="insideCallout" role="status"></div>
             <div class="hidden" id="insideComplete">
               <div class="mnemonic">記憶口訣：琺瑯質在外，象牙質在內。</div>
               <div class="story-chat-row">
-                <button class="story-chat-button" type="button" data-story-dialogue="position-or-layer" aria-pressed="false">💬 接受亮亮博士的觀念提示</button>
+                <button class="story-chat-button" type="button" data-story-dialogue="position-or-layer" aria-pressed="false"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#speech"></use></svg> 接受亮亮博士的觀念提示</button>
               </div>
               <div class="actions"><button class="primary" type="button" data-go="6">接受牙齒工程師挑戰 →</button></div>
             </div>
@@ -1512,7 +1515,7 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
           </div>
           <div class="two-column">
             <div class="tooth-stage">
-              <div class="image-slot" data-image="toothCrossSection"><div class="image-fallback"><span>🦷</span><small>琺瑯質、象牙質與牙髓的剖面圖</small></div></div>
+              <div class="image-slot" data-image="toothCrossSection"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>琺瑯質、象牙質與牙髓的剖面圖</small></div></div>
               <div class="tooth-zone zone-enamel">最外保護層</div>
               <div class="tooth-zone zone-dentin">內層構造</div>
             </div>
@@ -1538,9 +1541,9 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
               <div class="dialogue"><strong>亮亮博士</strong>「不是喔！這些名稱是在用不同角度認識同一顆牙齒。」</div>
             </div>
             <div class="category-grid">
-              <article class="category-card"><div class="icon">🌱</div><h3>成長</h3><p>乳齒／恆齒，代表牙齒成長的不同階段。</p></article>
-              <article class="category-card"><div class="icon">👑</div><h3>位置</h3><p>牙冠／牙根，代表牙齒不同的位置。</p></article>
-              <article class="category-card"><div class="icon">✨</div><h3>構造</h3><p>琺瑯質／象牙質，代表牙齒由外到內的構造。</p></article>
+              <article class="category-card"><div class="icon"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"></use></svg></div><h3>成長</h3><p>乳齒／恆齒，代表牙齒成長的不同階段。</p></article>
+              <article class="category-card"><div class="icon"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#crown"></use></svg></div><h3>位置</h3><p>牙冠／牙根，代表牙齒不同的位置。</p></article>
+              <article class="category-card"><div class="icon"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sparkle"></use></svg></div><h3>構造</h3><p>琺瑯質／象牙質，代表牙齒由外到內的構造。</p></article>
             </div>
             <div class="mnemonic">一顆牙齒可以同時有牙冠、牙根、琺瑯質和象牙質。</div>
             <div class="actions"><button class="primary" type="button" data-go="7">開始六題知識挑戰 →</button></div>
@@ -1579,15 +1582,15 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
             <p class="lead">點三張卡，說說牙齒的三個重點。</p>
           </div>
           <div class="summary-characters">
-            <div class="image-slot compact" data-image="yabao"><div class="image-fallback"><span>🦷</span><small>牙寶</small></div></div>
-            <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><span>🌱</span><small>乳乳</small></div></div>
-            <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><span>🛡️</span><small>恆恆</small></div></div>
-            <div class="image-slot compact" data-image="brightDoctor"><div class="image-fallback"><span>✨</span><small>亮亮博士</small></div></div>
+            <div class="image-slot compact" data-image="yabao"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>牙寶</small></div></div>
+            <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"/></svg><small>乳乳</small></div></div>
+            <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#shield"/></svg><small>恆恆</small></div></div>
+            <div class="image-slot compact" data-image="brightDoctor"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sparkle"/></svg><small>亮亮博士</small></div></div>
           </div>
           <div class="category-grid" id="reviewCards">
-            <button class="review-card" type="button" data-review="growth"><strong>🌱 成長</strong><p class="review-detail">乳齒 → 換牙 → 恆齒</p></button>
-            <button class="review-card" type="button" data-review="position"><strong>👑 位置</strong><p class="review-detail">牙冠在牙齦上方；牙根在牙齦下方。</p></button>
-            <button class="review-card" type="button" data-review="inside"><strong>✨ 構造</strong><p class="review-detail">琺瑯質在外；象牙質在內。</p></button>
+            <button class="review-card" type="button" data-review="growth"><strong><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"></use></svg> 成長</strong><p class="review-detail">乳齒 → 換牙 → 恆齒</p></button>
+            <button class="review-card" type="button" data-review="position"><strong><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#crown"></use></svg> 位置</strong><p class="review-detail">牙冠在牙齦上方；牙根在牙齦下方。</p></button>
+            <button class="review-card" type="button" data-review="inside"><strong><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sparkle"></use></svg> 構造</strong><p class="review-detail">琺瑯質在外；象牙質在內。</p></button>
           </div>
           <div class="dialogue-stack">
             <div class="dialogue"><strong>牙寶</strong>「原來一顆牙齒有這麼多不同的部分！」</div>
@@ -1599,7 +1602,7 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
 
       <section class="screen" id="screen9" data-screen="9" aria-labelledby="title9">
         <div class="panel finish-panel">
-          <div class="finish-mark" aria-hidden="true">🎉</div>
+          <div class="finish-mark" aria-hidden="true"><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#celebration"></use></svg></div>
           <p class="eyebrow" style="margin-right:auto;margin-left:auto;">牙齒王國</p>
            <h2 id="title9">牙齒王國大探索完成！</h2>
            <p class="lead" style="margin-right:auto;margin-left:auto;">帶著剛學到的知識，試試護牙挑戰。</p>
