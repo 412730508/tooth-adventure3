@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <title>牙齒王國手繪圖示</title>
+  <symbol id="tooth" viewBox="0 0 64 64">
+    <path d="M18 9c-8 4-10 15-6 24l6 17c2 6 7 6 9 0l4-11 4 11c2 6 7 6 9 0l8-19c4-10 0-20-9-23-6-2-9 1-13 1s-7-3-12 0Z" fill="#fff8e9" stroke="#514237" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M17 16c3-4 7-5 11-3m10 1c4-2 8 0 10 4" fill="none" stroke="#dfcda9" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="sprout" viewBox="0 0 64 64">
+    <path d="M32 52V28" fill="none" stroke="#587b61" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M31 34C18 34 11 27 12 16c12-1 21 5 20 17" fill="#c9dfbd" stroke="#514237" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M33 29c0-12 7-20 19-19 1 12-5 20-18 21" fill="#dce9bd" stroke="#514237" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M22 55h20" stroke="#ad7953" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="shield" viewBox="0 0 64 64">
+    <path d="M32 7 52 14v15c0 13-8 22-20 29C20 51 12 42 12 29V14L32 7Z" fill="#dce9df" stroke="#514237" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M24 26c-4 2-4 7-2 11l3 8c1 3 4 3 5 0l2-5 2 5c1 3 4 3 5 0l4-9c2-5 0-10-4-11-3-1-5 1-7 1s-4-1-8 0Z" fill="#fff8e9" stroke="#514237" stroke-width="2.3" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="apple" viewBox="0 0 64 64">
+    <path d="M32 21c-9-8-22 0-19 15 2 11 9 19 16 17 2-1 4-1 6 0 7 2 14-6 16-17 3-15-10-23-19-15Z" fill="#e9a18a" stroke="#514237" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M32 22c0-7 4-11 11-12" fill="none" stroke="#514237" stroke-width="3" stroke-linecap="round"/>
+    <path d="M34 15c5-8 13-7 17-4-2 7-8 10-16 8" fill="#c5d8a9" stroke="#514237" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M20 32c-2 5-1 10 2 14" fill="none" stroke="#f7c4a9" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="speech" viewBox="0 0 64 64">
+    <path d="M10 14c0-5 4-8 9-8h27c5 0 8 3 8 8v21c0 5-3 8-8 8H30L17 54v-11c-5-1-7-4-7-8V14Z" fill="#f4e6cb" stroke="#514237" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="23" cy="26" r="2.5" fill="#6b8290"/><circle cx="32" cy="26" r="2.5" fill="#6b8290"/><circle cx="41" cy="26" r="2.5" fill="#6b8290"/>
+  </symbol>
+  <symbol id="position" viewBox="0 0 64 64">
+    <path d="M32 56s19-19 19-33a19 19 0 1 0-38 0c0 14 19 33 19 33Z" fill="#dce9eb" stroke="#514237" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M23 20c-3 2-3 6-1 9l3 7c1 3 4 3 5 0l2-4 2 4c1 3 4 3 5 0l4-8c2-4 0-8-4-9-2-1-5 1-7 1s-5-1-9 0Z" fill="#fff8e9" stroke="#514237" stroke-width="2.2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="crown" viewBox="0 0 64 64">
+    <path d="m10 20 13 10 9-17 9 17 13-10-5 27H15l-5-27Z" fill="#e9d58d" stroke="#514237" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M16 52h32" stroke="#514237" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="10" cy="18" r="3.5" fill="#e8a18b" stroke="#514237" stroke-width="2"/><circle cx="32" cy="11" r="3.5" fill="#e8a18b" stroke="#514237" stroke-width="2"/><circle cx="54" cy="18" r="3.5" fill="#e8a18b" stroke="#514237" stroke-width="2"/>
+  </symbol>
+  <symbol id="root" viewBox="0 0 64 64">
+    <path d="M16 11c-6 4-7 13-4 20l6 17c2 6 7 6 9 0l5-13 5 13c2 6 7 6 9 0l7-18c3-9-1-17-8-20-5-2-9 1-13 1s-10-3-16 0Z" fill="#fff8e9" stroke="#514237" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M19 27h26" stroke="#c77d62" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M23 16c3-3 7-4 10-2m4 1c3-2 6-1 8 2" fill="none" stroke="#dfcda9" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="celebration" viewBox="0 0 64 64">
+    <path d="m32 7 4.2 14.1L50 15l-7 13.1L58 32l-15 4.1L50 49l-13.8-6.1L32 57l-4.2-14.1L14 49l7-12.9L6 32l15-3.9L14 15l13.8 6.1L32 7Z" fill="#e9d58d" stroke="#514237" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M8 10 12 6m40 5 4-4M8 53l4 4m40-4 4 4" stroke="#df987d" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="magnifier" viewBox="0 0 64 64">
+    <circle cx="27" cy="26" r="17" fill="#dbeaf0" stroke="#514237" stroke-width="3"/>
+    <path d="m39 39 16 16" stroke="#514237" stroke-width="6" stroke-linecap="round"/>
+    <path d="M19 25c1-5 5-8 10-9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="sparkle" viewBox="0 0 64 64">
+    <path d="M25 8c2 14 6 18 19 20-13 2-17 6-19 20-2-14-6-18-19-20C19 26 23 22 25 8Z" fill="#e9d58d" stroke="#514237" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M49 37c1 7 3 9 10 10-7 1-9 3-10 10-1-7-3-9-10-10 7-1 9-3 10-10Z" fill="#e8a18b" stroke="#514237" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+</svg>
