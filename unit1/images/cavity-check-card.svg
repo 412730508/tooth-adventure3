@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+<title id="title">牙寶觀察牙齒蛀牙黑點</title><desc id="desc">水彩鉛筆風格的海底場景，牙寶拿放大鏡查看牙齒上的小黑點。</desc>
+<defs>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#bfe0e8"/><stop offset="1" stop-color="#8bb6c6"/></linearGradient>
+ <linearGradient id="sand" x2="0" y2="1"><stop stop-color="#f4e1ae"/><stop offset="1" stop-color="#d8bd86"/></linearGradient>
+ <pattern id="pencil" width="22" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)"><path d="M0 3h22M4 10h18M0 16h12" stroke="#fff" stroke-opacity=".13" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#sea)"/><rect width="800" height="450" fill="url(#pencil)"/>
+<path d="M0 335Q125 312 250 343t265-5q155-30 285 10v102H0Z" fill="url(#sand)" stroke="#867257" stroke-width="5"/>
+<path d="M18 338q20-72 18-112m-5 66q-32-8-26-38m30 14q34-29 25-56m-8 123q30-55 54-47" fill="none" stroke="#668d7c" stroke-width="14" stroke-linecap="round"/>
+<path d="M790 352q-22-57-18-104m8 68q28-16 18-44m-29 90q-22-45-42-42" fill="none" stroke="#668d7c" stroke-width="13" stroke-linecap="round"/>
+<path d="M433 82c-50-18-104 16-102 72 1 25 12 47 21 70l17 55c5 16 19 17 26 1l20-46 21 47c7 15 21 13 26-2l21-59c10-27 19-46 17-71-4-56-52-83-89-67Z" fill="#fffaf0" stroke="#55483a" stroke-width="8" stroke-linejoin="round"/>
+<path d="M358 110q19-21 42-10m68 7q20 2 30 22" fill="none" stroke="#d6c7a6" stroke-width="5" stroke-linecap="round"/>
+<circle cx="482" cy="168" r="13" fill="#554237" stroke="#372e29" stroke-width="3"/><circle cx="478" cy="164" r="4" fill="#8f7660"/>
+<path d="M225 252q28-38 77-20l40 14-14 93-71 24-54-32Z" fill="#e9aa86" stroke="#55483a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M236 248q20-35 49-28 21 5 27 25-31 12-76 3Z" fill="#d7a078" stroke="#55483a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M245 280q9-5 16 0m34 0q9-5 16 0m-35 20q12 9 24 0" fill="none" stroke="#55483a" stroke-width="5" stroke-linecap="round"/>
+<path d="m232 317-57 54 25 24 68-50m94-77 43-25 15 27-43 32" fill="#f6eee0" stroke="#55483a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M162 365 112 402m129-45 51 43" stroke="#55483a" stroke-width="13" stroke-linecap="round"/>
+<circle cx="394" cy="237" r="49" fill="#dcebf0" fill-opacity=".82" stroke="#4d7180" stroke-width="8"/><path d="m430 273 44 47" stroke="#4d7180" stroke-width="15" stroke-linecap="round"/>
+<path d="M369 218q17-24 39-13" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="128" cy="91" r="10" fill="none" stroke="#e8f7f7" stroke-width="5"/><circle cx="175" cy="143" r="6" fill="none" stroke="#e8f7f7" stroke-width="4"/><circle cx="602" cy="96" r="11" fill="none" stroke="#e8f7f7" stroke-width="5"/>
+<path d="m579 325 18-12 18 11-17 12Zm81 29 15-10 15 10-14 11Z" fill="#9a988e" stroke="#6f6b62" stroke-width="4"/>
+<path d="m521 119 7-16m-34-6 12-12m83 71 18-3" stroke="#f3d27d" stroke-width="6" stroke-linecap="round"/>
+</svg>
