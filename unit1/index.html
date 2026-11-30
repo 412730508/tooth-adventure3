@@ -2917,7 +2917,7 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
       <div class="brand-row">
         <div class="brand">
           牙寶歷險記｜第一單元
-          <span class="act-label" id="actLabel">第一段・單元首頁</span>
+          <span class="act-label" id="actLabel">安心看牙</span>
         </div>
         <button class="restart" id="restartButton" type="button">↻ 重新開始</button>
       </div>
@@ -2949,12 +2949,12 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
         <div class="panel">
           <div class="story-layout">
             <div>
-              <p class="eyebrow">第一段｜安心看牙大冒險</p>
+              <p class="eyebrow">安心看牙大冒險</p>
               <h1 id="introTitle1">牙寶歷險記</h1>
               <p class="lead">
                 牙寶要看牙醫，有點緊張。陪他一起看看吧！
               </p>
-              <button class="primary" type="button" data-go="2">開始第一段冒險 →</button>
+              <button class="primary" type="button" data-go="2">開始冒險 →</button>
             </div>
             <div class="clinic-scene" aria-label="牙寶站在韋登牙醫診所前">
               <div class="clinic-building" aria-hidden="true">
@@ -3103,7 +3103,7 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
             </div>
             <div class="feedback" id="introQuizFeedback" role="status" aria-live="polite"></div>
             <div class="center-actions hidden" id="introQuizContinue">
-              <button class="primary" type="button" data-go="5">完成第一段學習 →</button>
+              <button class="primary" type="button" data-go="5">繼續冒險 →</button>
             </div>
           </div>
         </div>
@@ -3113,7 +3113,7 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
       <section class="screen" id="screen5" data-screen="5" aria-labelledby="introTitle5">
         <div class="panel">
           <div class="section-head">
-            <p class="eyebrow">第一段｜學習回顧</p>
+            <p class="eyebrow">安心看牙</p>
             <h2 id="introTitle5">牙寶學會了！</h2>
             <p class="lead">先記住三件事。</p>
           </div>
@@ -3139,8 +3139,7 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
           </div>
 
           <div class="part-transition">
-            <h3>第一段完成！接著進入第二段</h3>
-            <p>接下來會更深入體驗看牙流程、牙齒守護知識與生活情境。遊戲會在兩段內容全部完成後解鎖。</p>
+            <h3>走進診間，看看真正的看牙流程。</h3>
             <button class="primary" type="button" data-go="6">開始第二段 →</button>
           </div>
         </div>
@@ -3548,10 +3547,10 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
         <div class="panel finish-panel">
           <div class="confetti" id="confetti" aria-hidden="true"></div>
           <div class="finish-icon" aria-hidden="true"><svg class="unit-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit1-icons.svg#party"></use></svg></div>
-          <p class="eyebrow">全部完成｜遊戲解鎖</p>
-          <h2 id="title9">第一單元學習完成</h2>
+          <p class="eyebrow">安心看牙</p>
+          <h2 id="title9">牙寶準備好看牙了！</h2>
           <p class="lead" style="margin-right:auto;margin-left:auto;">
-            牙寶已經不再只是面對未知，而是知道流程、工具、牙齒知識，也知道可以說出自己的感覺。
+            看牙前先了解流程，緊張時也可以告訴牙醫。
           </p>
 
           <ul class="completion-list">
@@ -3598,20 +3597,20 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
     const GAME_URL = "https://412730508.github.io/tooth-adventure3/unit2/";
 
     const actNames = [
-      "第一段・單元首頁",
-      "第一段・牙寶有點緊張",
-      "第一段・牙醫到底在做什麼？",
-      "第一段・牙醫可以發現什麼？",
-      "第一段・學習回顧",
-      "第二段・今天要看牙醫？",
-      "第二段・牙寶的疑問",
-      "第二段・探索牙醫診間",
-      "第二段・真正看牙時會發生什麼？",
-      "第二段・為什麼要看牙醫？",
-      "第二段・牙齒偵探事務所",
-      "第二段・如果是你，你會怎麼做？",
-      "第二段・安心看牙回顧",
-      "全部完成・解鎖遊戲"
+      "安心看牙",
+      "牙寶有點緊張",
+      "牙醫到底在做什麼？",
+      "牙醫可以發現什麼？",
+      "學習回顧",
+      "今天要看牙醫？",
+      "牙寶的疑問",
+      "探索牙醫診間",
+      "真正看牙時會發生什麼？",
+      "為什麼要看牙醫？",
+      "牙齒偵探事務所",
+      "如果是你，你會怎麼做？",
+      "安心看牙回顧",
+      "護牙挑戰"
     ];
 
     const screens = Array.from(document.querySelectorAll(".screen"));
