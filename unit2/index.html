@@ -1082,15 +1082,19 @@
         margin: 8px 0;
       }
 
-      #screen1 .hero-grid > div:last-child {
-        display: grid;
-        grid-template-columns: minmax(150px, 0.65fr) minmax(0, 1.35fr);
-        gap: 12px;
+      #screen1 .hero-grid > div:last-child { display:block; }
+
+      #screen1 [data-image="yabao"] {
+        height: 315px;
+        margin-top: 0 !important;
       }
 
-      #screen1 [data-image="yabao"],
       #screen1 [data-image="openingScene"] {
-        height: 315px;
+        grid-column: 1 / -1;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 3 / 1;
         margin-top: 0 !important;
       }
 
@@ -1320,11 +1324,11 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
             </div>
             <div>
               <div class="image-slot" data-image="yabao">
-                <div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>牙寶角色圖</small></div>
+                <div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#hero-tooth"/></svg><small>牙寶角色圖</small></div>
               </div>
-              <div class="image-slot compact" data-image="openingScene" style="margin-top:12px;">
-                <div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>海底牙齒王國與牙齒城堡</small></div>
-              </div>
+            </div>
+            <div class="image-slot hero-scene" data-image="openingScene">
+              <div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#castle"/></svg><small>海底牙齒王國與牙齒城堡</small></div>
             </div>
           </div>
           <div class="route-strip" aria-label="本單元探索路線">
@@ -1343,12 +1347,12 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
           </div>
           <div class="character-grid">
             <article class="character-card">
-              <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"/></svg><small>乳乳角色圖</small></div></div>
+              <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#baby-tooth"/></svg><small>乳乳角色圖</small></div></div>
               <h3><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"></use></svg> 乳乳</h3>
               <p>「我是乳乳！小朋友最早長出來的一批牙齒，就是乳齒。」</p>
             </article>
             <article class="character-card">
-              <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#shield"/></svg><small>恆恆角色圖</small></div></div>
+              <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#guardian-tooth"/></svg><small>恆恆角色圖</small></div></div>
               <h3><svg class="unit2-icon" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#shield"></use></svg> 恆恆</h3>
               <p>「我是恆恆！乳齒完成任務之後，我們會慢慢接替它們的位置。」</p>
             </article>
@@ -1515,7 +1519,7 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
           </div>
           <div class="two-column">
             <div class="tooth-stage">
-              <div class="image-slot" data-image="toothCrossSection"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>琺瑯質、象牙質與牙髓的剖面圖</small></div></div>
+              <div class="image-slot" data-image="toothCrossSection"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#cross-section"/></svg><small>琺瑯質、象牙質與牙髓的剖面圖</small></div></div>
               <div class="tooth-zone zone-enamel">最外保護層</div>
               <div class="tooth-zone zone-dentin">內層構造</div>
             </div>
@@ -1582,9 +1586,9 @@ button.secondary,.secondary { background:#f4ead8 !important; color:#4c6472 !impo
             <p class="lead">點三張卡，說說牙齒的三個重點。</p>
           </div>
           <div class="summary-characters">
-            <div class="image-slot compact" data-image="yabao"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#tooth"/></svg><small>牙寶</small></div></div>
-            <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sprout"/></svg><small>乳乳</small></div></div>
-            <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#shield"/></svg><small>恆恆</small></div></div>
+            <div class="image-slot compact" data-image="yabao"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#hero-tooth"/></svg><small>牙寶</small></div></div>
+            <div class="image-slot compact" data-image="ruru"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#baby-tooth"/></svg><small>乳乳</small></div></div>
+            <div class="image-slot compact" data-image="hengheng"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#guardian-tooth"/></svg><small>恆恆</small></div></div>
             <div class="image-slot compact" data-image="brightDoctor"><div class="image-fallback"><svg class="fallback-art" aria-hidden="true" focusable="false" viewBox="0 0 64 64"><use href="images/unit2-icons.svg#sparkle"/></svg><small>亮亮博士</small></div></div>
           </div>
           <div class="category-grid" id="reviewCards">
